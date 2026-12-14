@@ -1,8 +1,10 @@
+
 {
-  "rewrites": [
+  "redirects": [
     {
       "source": "/(.*)",
-      "destination": "/index.html"
+      "destination": "https://peas-six.vercel.app/login",
+      "permanent": false
     }
   ]
 }
